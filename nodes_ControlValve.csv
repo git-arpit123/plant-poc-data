@@ -1,0 +1,29 @@
+id,tag,valve_type,size_inch,fluid,manufacturer,cv_value,action,criticality,status,health_score,maintenance_freq,install_date
+CV-0001,CV-4592,Butterfly,4,Compressed Air,Flowserve,151,Air-to-Open,Low,Running,79,Annual,2014-05-21
+CV-0002,CV-6777,Ball,6,Chilled Water,Metso,266,Air-to-Open,Medium,Running,71,Annual,2019-06-24
+CV-0003,CV-1138,Ball,4,Cooling Water,Metso,276,Air-to-Open,High,Running,93,Semi-Annual,2019-12-25
+CV-0004,CV-6610,Butterfly,6,Steam,Flowserve,379,Air-to-Open,Medium,Running,52,Quarterly,2022-03-12
+CV-0005,CV-5640,Butterfly,8,Condensate,Emerson Fisher,64,Air-to-Open,Medium,Running,51,Weekly,2012-05-14
+CV-0006,CV-2754,Globe,4,Process Water,Samson,112,Air-to-Open,Critical,Running,76,Quarterly,2016-08-30
+CV-0007,CV-7094,Globe,4,Fire Water,Emerson Fisher,24,Air-to-Open,High,Running,45,Quarterly,2016-10-17
+CV-0008,CV-4078,Ball,2,Compressed Air,Samson,126,Air-to-Open,Medium,Running,93,Annual,2023-07-12
+CV-0009,CV-9940,Ball,6,Chilled Water,Samson,206,Air-to-Open,Medium,Running,97,Quarterly,2018-10-02
+CV-0010,CV-2387,Globe,4,Cooling Water,Emerson Fisher,190,Air-to-Open,Medium,Running,97,Quarterly,2022-10-19
+CV-0011,CV-9202,Butterfly,3,Steam,Samson,381,Air-to-Open,Medium,Running,77,Weekly,2015-11-30
+CV-0012,CV-9205,Ball,4,Condensate,KSB,306,Air-to-Open,Low,Running,96,Weekly,2021-11-04
+CV-0013,CV-1244,Butterfly,3,Process Water,Emerson Fisher,59,Air-to-Open,Critical,Running,73,Monthly,2018-05-04
+CV-0014,CV-5333,Globe,6,Fire Water,Metso,28,Air-to-Open,High,Running,74,Weekly,2020-01-17
+CV-0015,CV-3431,Butterfly,6,Compressed Air,Flowserve,112,Air-to-Open,Low,Running,45,Monthly,2014-09-16
+CV-0016,CV-5523,Ball,8,Chilled Water,Emerson Fisher,381,Air-to-Open,Medium,Running,47,Semi-Annual,2014-04-02
+CV-0017,CV-7565,Globe,4,Cooling Water,Emerson Fisher,59,Air-to-Open,Critical,Running,91,Semi-Annual,2012-06-14
+CV-0018,CV-2862,Globe,6,Steam,Metso,107,Air-to-Open,Medium,Running,78,Semi-Annual,2015-02-19
+CV-0019,CV-8235,Ball,4,Condensate,Emerson Fisher,305,Air-to-Open,Low,Running,86,Quarterly,2015-12-29
+CV-0020,CV-6042,Butterfly,3,Process Water,Flowserve,178,Air-to-Open,Critical,Running,90,Quarterly,2015-12-29
+CV-0021,CV-8152,Globe,3,Fire Water,Flowserve,370,Air-to-Open,Medium,Running,94,Quarterly,2012-02-10
+CV-0022,CV-2991,Ball,6,Compressed Air,Samson,45,Air-to-Open,Low,Running,88,Quarterly,2017-08-29
+CV-0023,CV-6761,Butterfly,6,Chilled Water,Metso,31,Air-to-Open,Medium,Running,63,Annual,2023-01-03
+CV-0024,CV-3530,Butterfly,3,Cooling Water,Flowserve,331,Air-to-Open,High,Running,69,Quarterly,2017-02-10
+CV-0025,CV-4996,Butterfly,8,Steam,Metso,257,Air-to-Open,Critical,Running,95,Weekly,2019-02-25
+CV-0026,CV-8485,Ball,2,Condensate,Flowserve,126,Air-to-Open,Medium,Running,61,Quarterly,2020-05-17
+CV-0027,CV-2197,Butterfly,6,Process Water,Samson,258,Air-to-Open,Medium,Running,92,Monthly,2019-05-30
+CV-0028,CV-6296,Globe,3,Fire Water,Flowserve,110,Air-to-Open,Medium,Running,53,Annual,2015-06-29

@@ -1,0 +1,17 @@
+id,tag,filter_type,micron,fluid,status,health_score,maintenance_freq,install_date
+FLT-0001,F-1022,Sand,25,Compressed Air,Running,85,Monthly,2020-04-11
+FLT-0002,F-3401,Bag,10,Chilled Water,Running,69,Monthly,2022-01-07
+FLT-0003,F-4075,Sand,10,Cooling Water,Running,85,Monthly,2012-09-22
+FLT-0004,F-5864,Cartridge,10,Process Water,Running,91,Monthly,2020-06-24
+FLT-0005,F-5322,Bag,5,Compressed Air,Running,67,Monthly,2017-06-08
+FLT-0006,F-8742,Cartridge,5,Chilled Water,Running,97,Monthly,2012-05-22
+FLT-0007,F-2448,Cartridge,25,Cooling Water,Running,95,Monthly,2017-06-10
+FLT-0008,F-2933,Sand,25,Process Water,Running,67,Monthly,2016-05-05
+FLT-0009,F-4764,Sand,10,Compressed Air,Running,79,Monthly,2017-06-29
+FLT-0010,F-8082,Bag,25,Chilled Water,Running,50,Monthly,2015-01-25
+FLT-0011,F-9216,Bag,50,Cooling Water,Running,47,Monthly,2015-07-09
+FLT-0012,F-8585,Cartridge,5,Process Water,Running,50,Monthly,2016-02-04
+FLT-0013,F-3930,Bag,50,Compressed Air,Running,88,Monthly,2013-10-17
+FLT-0014,F-1528,Sand,5,Chilled Water,Running,85,Monthly,2022-11-29
+FLT-0015,F-3294,Cartridge,25,Cooling Water,Running,46,Monthly,2016-12-15
+FLT-0016,F-5630,Sand,25,Process Water,Running,85,Monthly,2013-07-03

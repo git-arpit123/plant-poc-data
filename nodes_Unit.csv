@@ -1,0 +1,41 @@
+id,name,unit_type,criticality
+UNT-0001,Quality Lab Unit 1,Quality Lab,Critical
+UNT-0002,Quality Lab Unit 2,Quality Lab,High
+UNT-0003,Quality Lab Unit 3,Quality Lab,Medium
+UNT-0004,Production Unit 1,Production,Medium
+UNT-0005,Production Unit 2,Production,Medium
+UNT-0006,Production Unit 3,Production,Critical
+UNT-0007,Packaging Unit 1,Packaging,Medium
+UNT-0008,Packaging Unit 2,Packaging,Low
+UNT-0009,Utilities Unit 1,Utilities,Low
+UNT-0010,Utilities Unit 2,Utilities,High
+UNT-0011,Quality Lab Unit 1,Quality Lab,Medium
+UNT-0012,Quality Lab Unit 2,Quality Lab,High
+UNT-0013,Quality Lab Unit 3,Quality Lab,High
+UNT-0014,Production Unit 1,Production,Medium
+UNT-0015,Production Unit 2,Production,Medium
+UNT-0016,Packaging Unit 1,Packaging,Medium
+UNT-0017,Packaging Unit 2,Packaging,High
+UNT-0018,Raw Material Storage Unit 1,Raw Material Storage,High
+UNT-0019,Raw Material Storage Unit 2,Raw Material Storage,High
+UNT-0020,Utilities Unit 1,Utilities,Medium
+UNT-0021,Utilities Unit 2,Utilities,Medium
+UNT-0022,Raw Material Storage Unit 1,Raw Material Storage,High
+UNT-0023,Raw Material Storage Unit 2,Raw Material Storage,Critical
+UNT-0024,Quality Lab Unit 1,Quality Lab,High
+UNT-0025,Quality Lab Unit 2,Quality Lab,Critical
+UNT-0026,Quality Lab Unit 3,Quality Lab,Low
+UNT-0027,Packaging Unit 1,Packaging,High
+UNT-0028,Packaging Unit 2,Packaging,Medium
+UNT-0029,Packaging Unit 3,Packaging,Low
+UNT-0030,Raw Material Storage Unit 1,Raw Material Storage,Critical
+UNT-0031,Raw Material Storage Unit 2,Raw Material Storage,Critical
+UNT-0032,Raw Material Storage Unit 3,Raw Material Storage,Medium
+UNT-0033,Production Unit 1,Production,Medium
+UNT-0034,Production Unit 2,Production,High
+UNT-0035,Production Unit 3,Production,Medium
+UNT-0036,Utilities Unit 1,Utilities,High
+UNT-0037,Utilities Unit 2,Utilities,Low
+UNT-0038,Utilities Unit 3,Utilities,Medium
+UNT-0039,Packaging Unit 1,Packaging,Medium
+UNT-0040,Packaging Unit 2,Packaging,Low

@@ -1,0 +1,17 @@
+id,tag,rating_kva,primary_kv,secondary_kv,vector_group,manufacturer,criticality,status,health_score,install_date,oil_type
+TRF-0001,TRF-1,1600,33,11,Dyn11,Eaton,Critical,Running,72,2009-07-09,Mineral
+TRF-0002,TRF-2,2000,33,11,Dyn11,GE,Critical,Running,88,2012-03-17,Mineral
+TRF-0003,DTRF-42,800,11,0.415,Dyn11,L&T,High,Running,58,2019-12-16,
+TRF-0004,DTRF-87,1250,11,0.415,Dyn11,Siemens,High,Running,73,2018-05-23,
+TRF-0005,TRF-1,2500,33,11,Dyn11,Eaton,Critical,Running,87,2014-11-30,Mineral
+TRF-0006,TRF-2,2000,33,11,Dyn11,Mitsubishi,Critical,Running,72,2011-09-18,Mineral
+TRF-0007,DTRF-71,1000,11,0.415,Dyn11,L&T,High,Running,56,2020-07-10,
+TRF-0008,DTRF-76,1000,11,0.415,Dyn11,Siemens,High,Running,49,2013-01-09,
+TRF-0009,TRF-1,2000,33,11,Dyn11,Schneider Electric,Critical,Running,84,2011-07-15,Mineral
+TRF-0010,TRF-2,1600,33,11,Dyn11,L&T,Critical,Running,89,2012-03-04,Mineral
+TRF-0011,DTRF-45,800,11,0.415,Dyn11,L&T,High,Running,52,2019-11-16,
+TRF-0012,DTRF-61,800,11,0.415,Dyn11,Siemens,High,Running,80,2020-08-16,
+TRF-0013,TRF-1,2500,33,11,Dyn11,Eaton,Critical,Running,86,2013-02-19,Mineral
+TRF-0014,TRF-2,2000,33,11,Dyn11,Mitsubishi,Critical,Running,98,2011-02-24,Mineral
+TRF-0015,DTRF-99,1250,11,0.415,Dyn11,Siemens,High,Running,71,2013-09-21,
+TRF-0016,DTRF-89,1250,11,0.415,Dyn11,L&T,High,Running,83,2019-06-05,

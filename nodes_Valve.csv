@@ -1,0 +1,29 @@
+id,tag,valve_type,size_inch,fluid,status,health_score,install_date
+VLV-0001,V-6318,Gate,2,Compressed Air,Open,97,2019-12-22
+VLV-0002,V-2481,Ball,3,Chilled Water,Open,56,2020-08-20
+VLV-0003,V-1748,Gate,4,Cooling Water,Open,50,2018-12-03
+VLV-0004,V-4268,Check,4,Steam,Open,49,2019-02-12
+VLV-0005,V-9892,Check,6,Condensate,Open,63,2021-10-23
+VLV-0006,V-2694,Gate,6,Process Water,Open,83,2014-10-02
+VLV-0007,V-6861,Globe,2,Fire Water,Open,58,2020-05-02
+VLV-0008,V-1215,Globe,6,Compressed Air,Open,97,2020-08-20
+VLV-0009,V-6499,Check,6,Chilled Water,Open,92,2019-11-13
+VLV-0010,V-1097,Check,8,Cooling Water,Open,74,2013-03-21
+VLV-0011,V-8509,Ball,2,Steam,Open,55,2020-01-09
+VLV-0012,V-9129,Globe,3,Condensate,Open,81,2022-08-16
+VLV-0013,V-4721,Check,8,Process Water,Open,81,2013-01-10
+VLV-0014,V-1202,Gate,4,Fire Water,Open,81,2019-03-14
+VLV-0015,V-2932,Gate,6,Compressed Air,Open,71,2023-04-30
+VLV-0016,V-2218,Ball,3,Chilled Water,Open,77,2019-07-10
+VLV-0017,V-1553,Ball,2,Cooling Water,Open,97,2020-06-22
+VLV-0018,V-3655,Gate,3,Steam,Open,57,2021-10-24
+VLV-0019,V-3721,Ball,3,Condensate,Open,98,2021-10-21
+VLV-0020,V-4563,Ball,6,Process Water,Open,50,2017-07-14
+VLV-0021,V-2316,Globe,3,Fire Water,Open,99,2016-07-23
+VLV-0022,V-8125,Gate,6,Compressed Air,Open,63,2012-11-22
+VLV-0023,V-8397,Check,2,Chilled Water,Open,54,2015-09-27
+VLV-0024,V-5992,Check,6,Cooling Water,Open,88,2018-08-12
+VLV-0025,V-3171,Ball,2,Steam,Open,58,2017-02-07
+VLV-0026,V-1906,Check,4,Condensate,Open,86,2015-02-20
+VLV-0027,V-2437,Check,8,Process Water,Open,86,2016-04-12
+VLV-0028,V-2383,Check,6,Fire Water,Open,46,2018-02-28

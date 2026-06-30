@@ -1,0 +1,9 @@
+id,tag,volume_m3,pressure_bar,criticality,status,health_score,install_date
+RCV-0001,AR-47,10,7.5,High,Running,85,2014-08-19
+RCV-0002,AR-88,16,7.5,High,Running,77,2013-09-06
+RCV-0003,AR-6,10,7.5,High,Running,86,2012-05-13
+RCV-0004,AR-83,5,7.5,High,Running,98,2020-05-21
+RCV-0005,AR-45,5,7.5,High,Running,49,2023-05-15
+RCV-0006,AR-53,16,7.5,High,Running,68,2022-07-22
+RCV-0007,AR-77,10,7.5,High,Running,79,2013-08-10
+RCV-0008,AR-39,10,7.5,High,Running,50,2019-08-13

@@ -1,0 +1,9 @@
+id,tag,comp_type,capacity_cfm,pressure_bar,power_kw,manufacturer,criticality,status,health_score,maintenance_freq,install_date
+CMP-0001,AC-25,Screw,750,7.5,160,Kaeser,Critical,Maintenance,93,Monthly,2019-10-16
+CMP-0002,AC-73,Screw,500,7.5,160,Ingersoll Rand,Critical,Standby,70,Monthly,2023-02-07
+CMP-0003,AC-60,Screw,750,7.5,75,ELGi,Critical,Running,79,Monthly,2023-10-31
+CMP-0004,AC-64,Screw,1000,7.5,75,ELGi,Critical,Running,74,Monthly,2023-01-24
+CMP-0005,AC-33,Screw,500,7.5,160,Kaeser,Critical,Running,47,Monthly,2017-04-06
+CMP-0006,AC-37,Screw,500,7.5,75,Kaeser,Critical,Standby,68,Monthly,2019-07-07
+CMP-0007,AC-98,Screw,500,7.5,110,Kaeser,Critical,Maintenance,97,Monthly,2021-07-10
+CMP-0008,AC-10,Screw,1000,7.5,75,Ingersoll Rand,Critical,Running,47,Monthly,2016-09-26

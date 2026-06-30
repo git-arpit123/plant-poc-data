@@ -1,0 +1,9 @@
+id,tag,capacity_m3h,cells,manufacturer,criticality,status,health_score,maintenance_freq,install_date
+CT-0001,CT-96,500,2,SPX,High,Running,90,Quarterly,2015-03-18
+CT-0002,CT-49,1000,2,SPX,High,Running,72,Quarterly,2020-05-02
+CT-0003,CT-43,750,4,BAC,High,Running,62,Quarterly,2018-12-08
+CT-0004,CT-25,500,4,SPX,High,Running,89,Quarterly,2019-09-13
+CT-0005,CT-62,1000,4,Paharpur,High,Running,64,Quarterly,2017-03-14
+CT-0006,CT-38,1000,3,BAC,High,Running,95,Quarterly,2020-10-17
+CT-0007,CT-97,750,3,BAC,High,Running,55,Quarterly,2015-12-26
+CT-0008,CT-52,750,2,SPX,High,Running,98,Quarterly,2019-06-29

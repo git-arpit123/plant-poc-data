@@ -1,0 +1,17 @@
+id,name,area_type,location
+ARE-0001,Quality Lab Area,Quality Lab,Block-A
+ARE-0002,Production Area,Production,Block-A
+ARE-0003,Packaging Area,Packaging,Block-A
+ARE-0004,Utilities Area,Utilities,Block-B
+ARE-0005,Quality Lab Area,Quality Lab,Block-D
+ARE-0006,Production Area,Production,Block-B
+ARE-0007,Packaging Area,Packaging,Block-D
+ARE-0008,Raw Material Storage Area,Raw Material Storage,Block-C
+ARE-0009,Utilities Area,Utilities,Block-B
+ARE-0010,Raw Material Storage Area,Raw Material Storage,Block-B
+ARE-0011,Quality Lab Area,Quality Lab,Block-C
+ARE-0012,Packaging Area,Packaging,Block-A
+ARE-0013,Raw Material Storage Area,Raw Material Storage,Block-C
+ARE-0014,Production Area,Production,Block-A
+ARE-0015,Utilities Area,Utilities,Block-D
+ARE-0016,Packaging Area,Packaging,Block-A

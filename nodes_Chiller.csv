@@ -1,0 +1,9 @@
+id,tag,capacity_tr,power_kw,refrigerant,manufacturer,criticality,status,health_score,maintenance_freq,install_date
+CHL-0001,CH-88,500,150,R134a,Trane,Critical,Running,72,Quarterly,2017-07-02
+CHL-0002,CH-59,500,250,R134a,Trane,Critical,Standby,53,Quarterly,2012-04-06
+CHL-0003,CH-31,200,250,R134a,Carrier,Critical,Running,75,Quarterly,2023-11-28
+CHL-0004,CH-58,350,250,R134a,Trane,Critical,Maintenance,50,Quarterly,2019-12-13
+CHL-0005,CH-58,350,350,R134a,Daikin,Critical,Standby,72,Quarterly,2018-06-27
+CHL-0006,CH-97,350,350,R134a,Carrier,Critical,Standby,91,Quarterly,2023-06-04
+CHL-0007,CH-45,350,350,R134a,Carrier,Critical,Maintenance,98,Quarterly,2023-09-28
+CHL-0008,CH-73,350,150,R134a,Trane,Critical,Running,47,Quarterly,2015-04-17

@@ -1,0 +1,9 @@
+id,tag,voltage_class,voltage_kv,bus_rating_a,manufacturer,criticality,status,health_score,install_date
+SWG-0001,HT-SWG-1,HT,11,2000,Mitsubishi,Critical,Running,98,2021-06-15
+SWG-0002,HT-SWG-2,HT,11,2000,Schneider Electric,Critical,Running,79,2021-08-10
+SWG-0003,HT-SWG-1,HT,11,2000,ABB,Critical,Running,77,2021-08-28
+SWG-0004,HT-SWG-2,HT,11,2000,GE,Critical,Running,81,2012-09-26
+SWG-0005,HT-SWG-1,HT,11,2000,GE,Critical,Running,96,2021-06-28
+SWG-0006,HT-SWG-2,HT,11,2000,GE,Critical,Running,72,2020-07-17
+SWG-0007,HT-SWG-1,HT,11,2000,ABB,Critical,Running,51,2013-04-26
+SWG-0008,HT-SWG-2,HT,11,2000,GE,Critical,Running,99,2021-11-13

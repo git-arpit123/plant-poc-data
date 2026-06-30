@@ -1,0 +1,13 @@
+id,tag,hx_type,duty_kw,fluid,criticality,status,health_score,maintenance_freq,install_date
+HEX-0001,HX-86,Plate,1000,Chilled Water,High,Running,97,Semi-Annual,2018-06-09
+HEX-0002,HX-83,Plate,200,Cooling Water,High,Running,62,Semi-Annual,2014-06-07
+HEX-0003,HX-20,Shell & Tube,500,Steam,High,Running,69,Semi-Annual,2015-07-20
+HEX-0004,HX-2,Plate,500,Chilled Water,High,Running,66,Semi-Annual,2012-06-19
+HEX-0005,HX-56,Shell & Tube,200,Cooling Water,High,Running,78,Semi-Annual,2021-11-29
+HEX-0006,HX-86,Plate,500,Steam,High,Running,69,Semi-Annual,2014-05-29
+HEX-0007,HX-70,Shell & Tube,200,Chilled Water,High,Running,76,Semi-Annual,2012-07-30
+HEX-0008,HX-69,Plate,1000,Cooling Water,High,Running,59,Semi-Annual,2018-07-05
+HEX-0009,HX-20,Shell & Tube,500,Steam,High,Running,89,Semi-Annual,2021-02-12
+HEX-0010,HX-72,Shell & Tube,500,Chilled Water,High,Running,66,Semi-Annual,2019-03-03
+HEX-0011,HX-13,Plate,1000,Cooling Water,High,Running,89,Semi-Annual,2013-08-29
+HEX-0012,HX-35,Shell & Tube,200,Steam,High,Running,73,Semi-Annual,2023-09-23

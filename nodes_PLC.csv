@@ -1,0 +1,13 @@
+id,tag,manufacturer,model,criticality,status,health_score,install_date
+PLC-0001,PLC-16,Yokogawa,S7-1301,High,Running,80,2023-02-11
+PLC-0002,PLC-88,Schneider,S7-560,High,Running,65,2020-12-19
+PLC-0003,PLC-65,Schneider,S7-1096,High,Running,53,2014-06-17
+PLC-0004,PLC-36,Siemens,S7-839,High,Running,89,2017-07-19
+PLC-0005,PLC-86,Yokogawa,S7-706,High,Running,75,2014-04-24
+PLC-0006,PLC-90,Schneider,S7-1328,High,Running,84,2016-01-24
+PLC-0007,PLC-8,Honeywell,S7-1174,High,Running,86,2013-02-27
+PLC-0008,PLC-39,Siemens,S7-851,High,Running,68,2018-04-17
+PLC-0009,PLC-45,Schneider,S7-1156,High,Running,60,2019-03-05
+PLC-0010,PLC-43,ABB,S7-1040,High,Running,92,2023-11-11
+PLC-0011,PLC-78,ABB,S7-787,High,Running,86,2018-03-10
+PLC-0012,PLC-27,Honeywell,S7-1086,High,Running,50,2014-05-21

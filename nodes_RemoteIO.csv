@@ -1,0 +1,17 @@
+id,tag,manufacturer,channels,status,health_score,install_date
+RIO-0001,RIO-14,Siemens,16,Running,54,2019-09-20
+RIO-0002,RIO-2,Schneider,16,Running,48,2019-09-03
+RIO-0003,RIO-77,Schneider,16,Running,72,2022-10-08
+RIO-0004,RIO-37,Yokogawa,16,Running,93,2021-08-14
+RIO-0005,RIO-25,Honeywell,64,Running,85,2015-05-03
+RIO-0006,RIO-16,Rockwell,32,Running,47,2018-02-21
+RIO-0007,RIO-19,Yokogawa,16,Running,84,2016-06-23
+RIO-0008,RIO-7,Yokogawa,32,Running,78,2018-11-15
+RIO-0009,RIO-7,Rockwell,16,Running,45,2013-03-03
+RIO-0010,RIO-96,ABB,16,Running,63,2022-08-03
+RIO-0011,RIO-78,Siemens,32,Running,56,2017-08-28
+RIO-0012,RIO-47,ABB,32,Running,52,2014-03-04
+RIO-0013,RIO-17,Schneider,64,Running,83,2014-09-12
+RIO-0014,RIO-76,Schneider,16,Running,57,2021-12-30
+RIO-0015,RIO-10,Honeywell,64,Running,66,2018-10-05
+RIO-0016,RIO-61,Rockwell,64,Running,91,2015-06-12

@@ -1,0 +1,5 @@
+id,tag,manufacturer,model,criticality,status,health_score,install_date
+DCS-0001,DCS-3,Schneider,System-303,Critical,Running,75,2017-12-17
+DCS-0002,DCS-3,Schneider,System-623,Critical,Running,56,2017-08-05
+DCS-0003,DCS-4,Rockwell,System-444,Critical,Running,72,2022-09-30
+DCS-0004,DCS-1,Schneider,System-665,Critical,Running,94,2014-12-03

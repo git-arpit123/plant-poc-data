@@ -1,0 +1,17 @@
+id,tag,relay_type,manufacturer,model,status,health_score,install_date
+REL-0001,REL-316,Earth Fault,Schneider Electric,7S445,Stopped,69,2018-03-29
+REL-0002,REL-304,Overcurrent,GE,7S256,Running,75,2014-07-26
+REL-0003,REL-813,Distance,Mitsubishi,7S800,Standby,52,2012-12-02
+REL-0004,REL-824,Differential,L&T,7S280,Standby,86,2018-01-21
+REL-0005,REL-664,Earth Fault,ABB,7S117,Running,62,2018-06-06
+REL-0006,REL-515,Earth Fault,GE,7S349,Fault,59,2018-09-23
+REL-0007,REL-680,Earth Fault,Schneider Electric,7S147,Maintenance,88,2018-04-15
+REL-0008,REL-793,Distance,L&T,7S873,Standby,95,2013-10-04
+REL-0009,REL-623,Distance,L&T,7S327,Stopped,53,2013-03-19
+REL-0010,REL-805,Overcurrent,ABB,7S790,Running,82,2014-04-05
+REL-0011,REL-234,Differential,Mitsubishi,7S202,Standby,96,2017-04-15
+REL-0012,REL-837,Distance,Mitsubishi,7S598,Running,80,2013-01-25
+REL-0013,REL-507,Differential,Eaton,7S492,Standby,92,2017-09-30
+REL-0014,REL-787,Distance,Siemens,7S672,Running,56,2017-11-02
+REL-0015,REL-420,Earth Fault,Siemens,7S423,Standby,76,2015-05-24
+REL-0016,REL-141,Earth Fault,Schneider Electric,7S826,Standby,74,2023-01-21

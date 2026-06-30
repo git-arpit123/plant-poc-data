@@ -1,0 +1,9 @@
+id,tag,voltage_v,bus_rating_a,manufacturer,criticality,status,health_score,install_date
+PCC-0001,PCC-25,415,2500,ABB,High,Running,60,2021-02-11
+PCC-0002,PCC-61,415,2500,Mitsubishi,High,Running,57,2020-04-01
+PCC-0003,PCC-35,415,2500,Siemens,High,Running,69,2015-06-17
+PCC-0004,PCC-56,415,2500,Eaton,High,Running,53,2019-09-08
+PCC-0005,PCC-37,415,2500,Schneider Electric,High,Running,65,2023-06-13
+PCC-0006,PCC-2,415,2500,ABB,High,Running,86,2012-05-08
+PCC-0007,PCC-37,415,2500,Eaton,High,Running,88,2014-09-26
+PCC-0008,PCC-14,415,2500,L&T,High,Running,95,2012-12-11

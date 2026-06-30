@@ -1,0 +1,5 @@
+id,tag,name,voltage_kv,manufacturer,criticality,status,health_score,install_date
+SUB-0001,SS-7,Main Receiving Substation,33,Eaton,Critical,Running,55,2013-03-29
+SUB-0002,SS-3,Main Receiving Substation,33,Mitsubishi,Critical,Running,85,2010-08-05
+SUB-0003,SS-4,Main Receiving Substation,33,Mitsubishi,Critical,Running,84,2011-12-29
+SUB-0004,SS-4,Main Receiving Substation,33,L&T,Critical,Running,56,2012-07-31

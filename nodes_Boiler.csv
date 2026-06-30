@@ -1,0 +1,5 @@
+id,tag,capacity_tph,pressure_bar,fuel,manufacturer,criticality,status,health_score,maintenance_freq,install_date
+BLR-0001,BLR-4,5,10.5,Natural Gas,Thermax,Critical,Running,81,Monthly,2023-02-27
+BLR-0002,BLR-8,5,10.5,Furnace Oil,Forbes Marshall,Critical,Running,48,Monthly,2014-09-24
+BLR-0003,BLR-7,5,10.5,Furnace Oil,Forbes Marshall,Critical,Running,75,Monthly,2014-06-11
+BLR-0004,BLR-8,15,10.5,Natural Gas,Cethar,Critical,Running,75,Monthly,2015-12-07

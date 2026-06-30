@@ -1,0 +1,49 @@
+id,tag,pump_type,flow_m3h,head_m,power_kw,manufacturer,fluid,criticality,status,health_score,maintenance_freq,install_date
+PMP-0001,P-3621,Centrifugal,50,80,45,Flowserve,Compressed Air,Low,Running,62,Annual,2014-09-02
+PMP-0002,P-2633,Positive Displacement,350,20,15,KSB,Chilled Water,Medium,Standby,47,Monthly,2017-07-27
+PMP-0003,P-1729,Centrifugal,200,20,75,Grundfos,Chilled Water,Critical,Running,59,Semi-Annual,2020-08-23
+PMP-0004,P-1886,Centrifugal,50,80,30,KSB,Cooling Water,Critical,Running,60,Weekly,2012-04-12
+PMP-0005,P-9222,Positive Displacement,100,80,30,Flowserve,Cooling Water,Low,Running,53,Monthly,2020-12-24
+PMP-0006,P-2595,Centrifugal,100,60,15,Sulzer,Steam,Critical,Running,63,Monthly,2013-07-12
+PMP-0007,P-5864,Centrifugal,100,60,75,Sulzer,Condensate,Medium,Standby,55,Semi-Annual,2019-12-15
+PMP-0008,P-3059,Positive Displacement,50,20,30,Grundfos,Condensate,High,Running,55,Annual,2020-06-19
+PMP-0009,P-6036,Positive Displacement,100,20,75,KSB,Process Water,Critical,Running,68,Annual,2019-02-13
+PMP-0010,P-7604,Positive Displacement,100,80,30,KSB,Process Water,Medium,Running,52,Annual,2020-10-16
+PMP-0011,P-2920,Positive Displacement,200,80,15,Grundfos,Fire Water,Medium,Running,52,Monthly,2012-08-30
+PMP-0012,P-4264,Centrifugal,200,60,75,Sulzer,Fire Water,High,Fault,57,Quarterly,2015-11-17
+PMP-0013,P-2442,Centrifugal,200,20,15,Flowserve,Compressed Air,Low,Running,48,Quarterly,2013-09-06
+PMP-0014,P-8069,Centrifugal,100,80,75,Kirloskar,Chilled Water,High,Running,68,Weekly,2013-02-06
+PMP-0015,P-7421,Positive Displacement,50,40,45,Sulzer,Chilled Water,High,Stopped,67,Quarterly,2018-06-17
+PMP-0016,P-3014,Positive Displacement,350,60,45,KSB,Cooling Water,Low,Running,88,Monthly,2022-06-17
+PMP-0017,P-9001,Positive Displacement,50,80,45,KSB,Cooling Water,Critical,Running,63,Annual,2015-06-24
+PMP-0018,P-5913,Positive Displacement,350,40,30,Kirloskar,Steam,High,Standby,73,Annual,2014-10-06
+PMP-0019,P-5247,Centrifugal,200,60,75,KSB,Condensate,Critical,Maintenance,55,Monthly,2014-03-01
+PMP-0020,P-5103,Centrifugal,50,20,75,Flowserve,Condensate,Medium,Stopped,56,Quarterly,2014-05-31
+PMP-0021,P-4285,Positive Displacement,50,40,30,Kirloskar,Process Water,Medium,Running,93,Weekly,2017-04-14
+PMP-0022,P-1583,Positive Displacement,100,60,75,Sulzer,Process Water,High,Stopped,59,Weekly,2013-03-29
+PMP-0023,P-6224,Centrifugal,50,60,75,Kirloskar,Fire Water,Medium,Running,53,Annual,2017-03-03
+PMP-0024,P-1512,Positive Displacement,50,60,45,Kirloskar,Fire Water,High,Running,91,Annual,2021-09-25
+PMP-0025,P-9368,Positive Displacement,100,80,15,Grundfos,Compressed Air,High,Fault,50,Weekly,2017-01-13
+PMP-0026,P-2372,Centrifugal,50,60,75,Sulzer,Chilled Water,High,Running,91,Annual,2018-04-07
+PMP-0027,P-4451,Positive Displacement,200,60,15,Flowserve,Chilled Water,High,Running,62,Semi-Annual,2021-11-04
+PMP-0028,P-6851,Positive Displacement,200,20,30,KSB,Cooling Water,Low,Maintenance,93,Quarterly,2021-05-30
+PMP-0029,P-6203,Positive Displacement,350,80,75,Sulzer,Cooling Water,High,Running,76,Monthly,2019-08-15
+PMP-0030,P-6089,Positive Displacement,100,20,15,Kirloskar,Steam,High,Maintenance,76,Annual,2017-08-09
+PMP-0031,P-6109,Centrifugal,100,20,75,Flowserve,Condensate,Critical,Standby,83,Monthly,2013-06-30
+PMP-0032,P-3754,Centrifugal,100,40,15,Kirloskar,Condensate,Critical,Running,45,Quarterly,2013-09-29
+PMP-0033,P-7525,Centrifugal,200,60,15,Kirloskar,Process Water,Medium,Maintenance,75,Annual,2022-03-12
+PMP-0034,P-1918,Positive Displacement,50,60,15,Kirloskar,Process Water,High,Maintenance,86,Annual,2012-05-16
+PMP-0035,P-3793,Centrifugal,350,40,30,Sulzer,Fire Water,High,Stopped,95,Quarterly,2016-08-26
+PMP-0036,P-1356,Positive Displacement,350,80,75,Sulzer,Fire Water,Medium,Running,68,Annual,2019-07-30
+PMP-0037,P-3941,Centrifugal,350,20,75,KSB,Compressed Air,High,Standby,86,Semi-Annual,2012-04-10
+PMP-0038,P-2656,Positive Displacement,50,60,45,Sulzer,Chilled Water,High,Running,92,Quarterly,2013-10-11
+PMP-0039,P-5467,Centrifugal,350,40,15,Sulzer,Chilled Water,Medium,Running,74,Annual,2019-02-19
+PMP-0040,P-8602,Centrifugal,50,80,75,Sulzer,Cooling Water,High,Standby,84,Monthly,2015-02-09
+PMP-0041,P-8559,Centrifugal,200,40,30,Sulzer,Cooling Water,Medium,Running,92,Weekly,2021-02-10
+PMP-0042,P-8929,Positive Displacement,50,20,45,Grundfos,Steam,High,Running,62,Annual,2014-09-06
+PMP-0043,P-8475,Centrifugal,200,80,45,Sulzer,Condensate,Medium,Running,75,Annual,2018-05-13
+PMP-0044,P-6610,Centrifugal,100,20,30,Grundfos,Condensate,High,Running,94,Annual,2022-08-01
+PMP-0045,P-8178,Positive Displacement,50,80,30,KSB,Process Water,High,Stopped,71,Monthly,2015-05-17
+PMP-0046,P-8673,Centrifugal,350,60,45,Grundfos,Process Water,Medium,Standby,61,Annual,2012-07-08
+PMP-0047,P-6351,Positive Displacement,100,60,30,Grundfos,Fire Water,Medium,Running,56,Weekly,2012-08-02
+PMP-0048,P-9301,Centrifugal,100,40,15,Sulzer,Fire Water,Medium,Running,65,Semi-Annual,2016-04-13

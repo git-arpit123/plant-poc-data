@@ -1,0 +1,9 @@
+id,tag,rating_kva,backup_min,manufacturer,criticality,status,health_score,install_date
+UPS-0001,UPS-45,20,60,Vertiv,Critical,Running,67,2022-03-06
+UPS-0002,UPS-92,40,15,Vertiv,Critical,Running,50,2015-08-06
+UPS-0003,UPS-53,10,15,APC,Critical,Running,67,2014-02-01
+UPS-0004,UPS-49,40,30,APC,Critical,Running,83,2013-01-27
+UPS-0005,UPS-21,20,15,Vertiv,Critical,Running,65,2018-07-14
+UPS-0006,UPS-71,20,30,Vertiv,Critical,Running,59,2016-03-02
+UPS-0007,UPS-42,40,60,Eaton,Critical,Running,58,2013-02-02
+UPS-0008,UPS-1,20,15,APC,Critical,Running,67,2012-09-02

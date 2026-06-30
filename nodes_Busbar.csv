@@ -1,0 +1,9 @@
+id,tag,voltage_kv,rating_a,material,status,health_score,install_date
+BUS-0001,BUS-44,11,2000,Copper,Running,46,2023-02-01
+BUS-0002,BUS-6,11,2000,Copper,Running,71,2020-03-03
+BUS-0003,BUS-63,11,2000,Copper,Running,59,2019-12-24
+BUS-0004,BUS-14,11,2000,Copper,Running,69,2023-04-16
+BUS-0005,BUS-72,11,2000,Copper,Running,80,2017-10-12
+BUS-0006,BUS-28,11,2000,Copper,Running,87,2015-11-21
+BUS-0007,BUS-75,11,2000,Copper,Running,45,2023-10-19
+BUS-0008,BUS-25,11,2000,Copper,Running,87,2022-09-02
